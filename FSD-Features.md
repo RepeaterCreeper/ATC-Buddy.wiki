@@ -1,4 +1,4 @@
-## Coordinate Based Events
+# Coordinate Based Events
 **This feature is being tested and may have some issues. Use at your own risk.**
 
 Coordinate Based Events is a feature that allows for custom events to occur when a plane enters a rectangular bounding box. This bounding box is setup by the user by marking the bottom left corner and the top right corner of the bounding box. ATC Buddy will then do the rest of the calculation to form a box around specified region, give or take a few pixels or so.
