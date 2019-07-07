@@ -17,6 +17,7 @@ These variables can be used in a `event` block.
 Here are quick texts to help explain the inputs in more detail. If you see an error in grammar, phraseology, etc. please open an issue.
 
 **FORM - New Scenario**
+
 This form is used to make a new scenario for CBE, it requires the following inputs:
 
 * Border Type
