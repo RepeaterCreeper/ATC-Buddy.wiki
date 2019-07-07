@@ -9,7 +9,7 @@ These variables can be used in a `event` block.
 * `callsign`
     * Get the callsign of the aircraft that just entered the bounding box.
 * `dep_runway`
-    * This will return the departure runway, to set this up you need to put in the remarks: `{"dep_runway": "xx"}``
+    * This will return the departure runway, to set this up you need to put in the remarks: `{"dep_runway": "xx"}`
 * `scratchpad`
     * Returns the scratchpad code given there is one entered. If not, it will return `??`
 
